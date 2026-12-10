@@ -4,6 +4,37 @@ A complete, responsive public website for an Islamic educational institution, bu
 
 The site is designed around one primary conversion action: starting a WhatsApp conversation with the Madrasah. Every contact action uses one central configuration file, a validated `wa.me` URL builder and message-specific prefill text.
 
+[![Madrasah Al-Noor homepage](docs/preview.jpg)](https://madrasah-murex.vercel.app)
+
+**Live:** https://madrasah-murex.vercel.app
+
+## The problem
+
+Community schools often run on WhatsApp. The timetable lives in one thread, the fee schedule in another, and a prospective parent has no single place to understand what the school teaches, who teaches it, or how to apply. That makes the school look less established than it is.
+
+Madrasah Al-Noor gives the institution a proper front door: the ethos is stated plainly, every programme has its own page, admissions has a structured enquiry form, and the teacher directory is honest — profiles appear only when confirmed, never as invented placeholders.
+
+## What it is
+
+- Programme catalogue with a detail page per subject (Qur'an, Tajweed, Hifz, Arabic, Islamic studies)
+- Admissions enquiry flow with validation and a WhatsApp fallback
+- Data-driven teacher directory with a truthful empty state
+- Events, gallery with lightbox, facilities, about and FAQ pages
+- Per-page SEO, canonical URLs, sitemap and Open Graph images
+- Accessibility: skip link, semantic landmarks, focus states and reduced motion
+
+## Stack
+
+Nuxt 4, Vue 3 and TypeScript; Nuxt UI with a custom forest-and-ivory system; Fraunces, Inter and Amiri via Fontsource; Vitest; static generation on Vercel. All institutional content lives in typed files under `app/data` and `app/config`.
+
+## What I'd do next
+
+1. **Add a small content admin** so the office can publish an event or update a programme without a developer.
+2. **Turn admissions into a tracked application** with a reference number and status view.
+3. **Publish a term calendar** — dates, holidays and assessment weeks are the most requested facts.
+4. **Grow the teacher directory with verified profiles** and a repeatable consent process.
+5. **Add analytics on the admissions journey** to see which programme pages lead to enquiries.
+
 ---
 
 ## Quick start
