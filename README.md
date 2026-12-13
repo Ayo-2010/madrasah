@@ -8,6 +8,14 @@ The site is designed around one primary conversion action: starting a WhatsApp c
 
 **Live:** https://madrasah-murex.vercel.app
 
+## Screenshots
+
+### Homepage
+![Homepage](./assets/screenshots/homepage.png)
+
+### Mobile view
+![Mobile view](./assets/screenshots/mobile.png)
+
 ## The problem
 
 Community schools often run on WhatsApp. The timetable lives in one thread, the fee schedule in another, and a prospective parent has no single place to understand what the school teaches, who teaches it, or how to apply. That makes the school look less established than it is.
